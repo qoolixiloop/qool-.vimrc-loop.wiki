@@ -80,6 +80,11 @@
 >
 > <details>
 > <summary>📖  key bindings: doing stuff in wrong mode </summary>
+> 📚
+>
+> Mainly used to do normal mode commands in insert mode and insert mode commands in normal mode.
+>
+> ![own key bindings][6]  
 >
 > 📚
 > </details>
