@@ -19,8 +19,15 @@
 > 📚
 >
 > <details>
-> <summary>📖  plugin manager and plugin installation </summary>
+> <summary>📖  vim-plug plugin manager and plugin installation </summary>
 > 📚
+>
+> **Vim-plug plugin manager:** easy to use, works perfectly.  
+> **Syntastic:** handles syntax checks, but needs additional software for each language. I use it together with shellcheck for bash scripts, which is indispenable.  
+> **Javacomplete2:** Java IDE, provides intellisense and code completion, the only plugin that worked for me, with a Python 3 compiled Vim version.  
+> **Vim-fugitive:** git wrapper, but I don't use it, I still prefer the shell and my own git wrapper bash scripts.  
+> **Python-mode:** Python IDE, provides intellisense, code completion, jump to definition.  
+> **Vim-Carbon-Now-Sh:** makes nice imagages of my code in many programming languages.  
 >
 > ![plugin manager][1]
 >
@@ -31,25 +38,29 @@
 > <summary>📖  self written plugins </summary>
 > 📚
 >
-> ![self written plugins[2]
+> Key bindings to call my own simple functions in my own plugin folder.
+>
+> ![self written plugins][2]
 >
 > 📚
 > </details>
 >
->
 > <details>
 > <summary>📖  plugin powerline </summary>
 > 📚
+>
+> Powerline plugin provides status line for vim, tmux, ... Useful because each mode in Vim has its own color. I do not use it for tmux.
 >
 > ![powerline][3]
 >
 > 📚
 > </details>
 >
->
 > <details>
 > <summary>📖  color scheme  </summary>
 > 📚
+>
+> My favorite color scheme is desert256. Not so bright like others, protects my eyes.  
 >
 > ![color scheme ][4]
 >
@@ -60,6 +71,8 @@
 > <summary>📖  plugin netrw  </summary>
 > 📚
 >
+> Netrw is vim's default file manager. I open all files with netrw. It has some very useful commands like: `c` to change working directory, `t` to open a file in a new tab, `D` to delete a file or  `R` to move or rename a file.  
+>
 > ![netrw][5]
 >
 > 📚
@@ -67,9 +80,6 @@
 >
 > <details>
 > <summary>📖  key bindings: doing stuff in wrong mode </summary>
-> 📚
->
-> ![wrong mode key bindings][6]
 >
 > 📚
 > </details>
@@ -78,7 +88,10 @@
 > <summary>📖  own key bindings </summary>
 > 📚
 >
-> ![own key bindings][7]
+> Here the redefinition of the arrow keys to move normally in wrapped lines is key. Without this it becomes very difficult to be productive with Vim. I never understood, why this isn't the default behaviour. What I frequently use is to toggle line numbers, line wrapping and to make invisible characters visible. E.g. in python or markdown, tabs, or trailing spaces and newlines have an important meaning.  
+>
+> ![own key bindings][71]  
+> ![own key bindings][72]  
 >
 > 📚
 > </details>
@@ -86,6 +99,8 @@
 > <details>
 > <summary>📖  own functions for key bindings </summary>
 > 📚
+>
+> This is just a function in Vimscript to toggle Vim's window size. Normally, such code should be moved to the own plugin folder in ~/.vim folder.  
 >
 > ![key binding functions][8]
 >
@@ -96,6 +111,8 @@
 > <summary>📖  own ex-commands </summary>
 > 📚
 >
+> This command is quite useful to see the changes made since last save to the file. Even though I normally just use `:w !diff % -` for a quick check.  
+>
 > ![own ex-commands][9]
 >
 > 📚
@@ -104,6 +121,8 @@
 > <details>
 > <summary>📖  filetype plugin indent on </summary>
 > 📚
+>
+> Used for filetype recogintion and indentation.  
 >
 > ![filetype plugin indent on][10]
 >
@@ -114,6 +133,8 @@
 > <summary>📖  save manual view </summary>
 > 📚
 >
+> This function is indispensable. It saves the manual foldings for each file in the folder ~/vim/view. Without this function, they would be lost after closing the buffer/file.  
+>
 > ![save manual view][11]
 >
 > 📚
@@ -122,6 +143,8 @@
 > <details>
 > <summary>📖  Vimscript filetype settings </summary>
 > 📚
+>
+> These are some settings for vimscript files. Mainly folding methods.  
 >
 > ![Vimscript filetype settings][12]
 >
@@ -132,25 +155,29 @@
 > <summary>📖  Python filetype settings </summary>
 > 📚
 >
+> These are a whole bunch of settings for python files.  
+>
 > ![Python filetype settings][13]
 >
 > 📚
 > </details>
 >
->
 > <details>
 > <summary>📖  Java filetype settings </summary>
 > 📚
+>
+> These are settings for java files. Just a method.  
 >
 > ![Java filetype settings][14]
 >
 > 📚
 > </details>
 >
->
 > <details>
 > <summary>📖  Bash filetype settings </summary>
 > 📚
+>
+> These are settings for bash scrips. Mainly about folding methods.  
 >
 > ![Bash filetype settings][15]
 >
@@ -161,6 +188,8 @@
 > <summary>📖  set options </summary>
 > 📚
 >
+> This is a list of settings that can be changed. Most of them are commented and kept in default mode. Here last one is essential to move normally in wrapped lines, with the arrow keys. Set listchars is important as well and used with a key binding to toogle invisible characters, like tabs, trailing spaces and newlines.  
+>
 > ![set options][16]
 >
 > 📚
@@ -169,6 +198,8 @@
 > <details>
 > <summary>📖  highlight cursorline </summary>
 > 📚
+>
+> Syntax highlighting is key, and the last line creates a nice cursor line with some filetypes.  
 >
 > ![highlight cursorline][17]
 >
@@ -179,6 +210,9 @@
 > <summary>📖  indentation and tab to space </summary>
 > 📚
 >
+> This defines the indentation depth. I prefer 2 spaces. And also set one tab
+> equal to two spaces.  
+>
 > ![indentation and tab to space][18]
 >
 > 📚
@@ -188,14 +222,18 @@
 > <summary>📖  wildmenu settings </summary>
 > 📚
 >
+> The wildmenu shows up when typing in the vim command line and pressing the tab-key. It uses Vims word completion and shows all possibilities in the wildmenu status line.  
+>
 > ![wildmenu settings][19]
 >
 > 📚
 > </details>
 >
 > <details>
-> <summary>📖  plugin java complete </summary>
+> <summary>📖  plugin javacomplete </summary>
 > 📚
+>
+> Some necessary settings for javacomplete plugin. Because my Vim is only compiled with Python 3, it didn't work properly. Javacomplete2 does. Not sure whether these instructions are also needed for Javacomplete2.  
 >
 > ![plugin java complete][20]
 >
@@ -206,6 +244,8 @@
 > <summary>📖  set document title in tmux and vim status line </summary>
 > 📚
 >
+> This was an attempt to set the document title in the tmux and vim status lines. The powerline plugin can do this much better. But since I don't use powerline for Tmux, its still useful there.  
+>
 > ![set document title][21]
 >
 > 📚
@@ -214,6 +254,8 @@
 > <details>
 > <summary>📖  plugin python mode </summary>
 > 📚
+>
+> Settings and keybindings of commands for the python-mode plugin. 
 >
 > ![plugin python mode][22]
 >
@@ -224,6 +266,8 @@
 > <summary>📖  Vimman man-page viewer </summary>
 > 📚
 >
+> Might be useful, but I actually still access the man pages directly from the shell. I couldn't see a benefit from reading them in vim.
+>
 > ![vimman man-page viewer][23]
 >
 > 📚
@@ -233,15 +277,18 @@
 > <summary>📖  Grip markdown preview in Browser </summary>
 > 📚
 >
-> ![grip markdown preview][24]
+> This is a key-binding to start Grip markdown preview. Grip is a must, when writing GitHub flavoured markdown code in vim, because it shows the page in a Browser tab. Not perfect, but good enough, and much better than commiting and pushing the page to GitHub to see a preview. I never used this key binding because Grip runs already for month in its own Tmux pane.  
+>
+> ![grip markdown preview][24]  
 >
 > 📚
 > </details>
 >
->
 > <details>
 > <summary>📖  autosave and autoreload all buffers </summary>
 > 📚
+>
+> This prevents from having many unsaved buffers, which usually would lead to swap files complaining, if one makes a pull from Github. Autosave when moving to another tab works fine. But if autoreload is working when the current file is edited from outside is not quite clear.  
 >
 > ![autosave and autoreload all buffers][25]
 >
@@ -699,7 +746,7 @@
 > " -----------------------------------------------------------------------------
 > " }}}
 > 
-> " highlighting syntax and cursurline -------------------------------------- {{{
+> " highlighting syntax and cursorline -------------------------------------- {{{
 > " -----------------------------------------------------------------------------
 > " syntax highlighting
 > syntax sync minlines=256
@@ -977,7 +1024,8 @@ qoolixiloop, 9. Dec. 2018
 [4]: pictures/vimrc_4.png
 [5]: pictures/vimrc_5.png
 [6]: pictures/vimrc_6.png
-[7]: pictures/vimrc_7.png
+[71]: pictures/vimrc_7a.png
+[72]: pictures/vimrc_7b.png
 [8]: pictures/vimrc_8.png
 [9]: pictures/vimrc_9.png
 [10]: pictures/vimrc_10.png
